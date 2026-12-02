@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KerneX-Kali</string>
+    <string name="app_subtitle">Kali GNU/Linux Rolling Terminal</string>
+    <string name="setup_title">Preparing Kali GNU/Linux Rolling</string>
+    <string name="setup_subtitle">Extracting full Kali Rolling rootfs with dpkg, nmap &amp; native PRoot runtime…</string>
+    <string name="new_tab">New Kali Tab</string>
+    <string name="search_hint">Find in terminal…</string>
+</resources>

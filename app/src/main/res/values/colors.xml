@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#0D1117</color>
+    <color name="bg_surface">#161B22</color>
+    <color name="bg_elevated">#21262D</color>
+    <color name="border_subtle">#30363D</color>
+    <color name="text_primary">#E6EDF3</color>
+    <color name="text_secondary">#8B949E</color>
+    <color name="debian_crimson">#D70A53</color>
+    <color name="debian_crimson_soft">#33D70A53</color>
+    <color name="accent_cyan">#58A6FF</color>
+    <color name="accent_green">#3FB950</color>
+    <color name="accent_amber">#D29922</color>
+    <color name="key_bg">#1C2128</color>
+    <color name="key_bg_pressed">#30363D</color>
+    <color name="key_bg_active">#D70A53</color>
+</resources>

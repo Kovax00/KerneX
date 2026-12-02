@@ -1,0 +1,58 @@
+# Local SDK & environment configuration (contains local machine paths)
+local.properties
+**/local.properties
+.env
+.env.*
+
+# Gradle & Kotlin caches
+.gradle/
+**/.gradle/
+.kotlin/
+**/.kotlin/
+gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+!vKali/gradle/wrapper/gradle-wrapper.jar
+
+# Build outputs & native intermediate files
+build/
+**/build/
+.cxx/
+**/.cxx/
+build_native/
+**/build_native/
+captures/
+.externalNativeBuild/
+
+# Built APKs & bundles (publish via GitHub Releases instead)
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Large generated rootfs tarballs (>80-105 MB; generate via scripts/build_*rootfs.sh)
+app/src/main/assets/rootfs/*.tar.xz
+vKali/app/src/main/assets/rootfs/*.tar.xz
+
+# External third-party sources (fetched via scripts/fetch_deps.sh; contains nested .git)
+third_party/
+
+# Signing keys & certificates
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# IDE & OS metadata
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.hprof
+
+# Local release publishing helper
+publish_release.ps1
+checksums-v1.4.0.txt

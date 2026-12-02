@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KerneX-Debian</string>
+    <string name="app_subtitle">Debian 12 Linux Terminal</string>
+    <string name="setup_title">Preparing Debian GNU/Linux 12</string>
+    <string name="setup_subtitle">Extracting full Bookworm rootfs with APT, dpkg &amp; native PRoot runtime…</string>
+    <string name="new_tab">New Terminal Tab</string>
+    <string name="search_hint">Find in terminal…</string>
+</resources>
